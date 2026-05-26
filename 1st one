@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int* Array(int numbers) {
+int* arrayPtr = new int[numbers];
+return arrayPtr;
+}
+
+int main() {
+int size = 5;
+
+int* DynamicArray = Array(size);
+
+
+for (int i = 0; i < size; i++) {
+DynamicArray[i] = (i + 1) * 10;
+cout << DynamicArray[i] << " ";
+}
+cout << endl;
+
+
+delete[] DynamicArray;
+
+return 0;
+}
